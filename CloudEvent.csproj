@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <OutputType>Exe</OutputType>
-    <StartupObject>CloudEvent.SendCloudEvent</StartupObject>
+    <StartupObject>CloudEvent.SendCloudEventSerialized</StartupObject>
   </PropertyGroup>
 
 </Project>
