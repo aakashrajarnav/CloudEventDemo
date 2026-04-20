@@ -48,7 +48,7 @@ public class SendCloudEvent
         Console.WriteLine($"Order Data: {orderData}");
 
         using var client = new HttpClient();
-        var content = new StringContent(orderData, Encoding.UTF8, "application/xml");
+        var content = new StringContent(orderData, Encoding.UTF8, "application/json");
 
         HttpResponseMessage response = await client.PostAsync(daprUrl, content);
         if (response.IsSuccessStatusCode)
